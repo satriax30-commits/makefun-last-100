@@ -1,0 +1,1 @@
+{"description":"My last $100 buys three cans of Enfamil and a pack of diapers — the 2 a.m. bottle, paid for.","license":"MIT","main":"main.ts","name":"makefun-last-100","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
